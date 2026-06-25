@@ -1,11 +1,11 @@
 {
   "name": "Age-of-Production-Graphics",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "title": "Age of Production Graphics",
   "author": "AndreusAxolotl",
   "homepage": "https://github.com/AndreusAxolotl/Age-of-Production-Graphics",
   "description": "The graphics mod that makes Age of Production work!",
-  "factorio_version": "2.0",
+  "factorio_version": "2.1",
   "dependencies": [
     "base"
   ]
